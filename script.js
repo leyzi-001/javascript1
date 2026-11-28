@@ -1,7 +1,7 @@
-var a = prompt();
+var leyzi = prompt();
 
-if (a[0] === a[0].toUpperCase()) {
-  console.log(a[0].toLowerCase() + a.slice(1));
+if (leyzi[0] === leyzi[0].toUpperCase()) {
+  console.log(leyzi[0].toLowerCase() + leyzi.slice(1));
 } else {
-  console.log(a[0].toUpperCase() + a.slice(1));
+  console.log(leyzi[0].toUpperCase() + leyzi.slice(1));
 }
